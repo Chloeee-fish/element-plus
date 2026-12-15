@@ -665,7 +665,7 @@
     // under a stationary pointer in Chromium (#25231).
     .#{$namespace}-table__body
       :where(tr.#{$namespace}-table__row)
-      > td.#{$namespace}-table__cell {
+      > :where(td.#{$namespace}-table__cell) {
       background-color: inherit;
     }
   }
